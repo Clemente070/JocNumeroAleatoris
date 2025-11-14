@@ -20,11 +20,12 @@ public class JocNumeroAleatoris {
         do{
             System.out.println("Adivina el numero aleatori: ");
             numero = llegir.nextInt();
-            
-            
-            
+            if (numero<0){
+                System.out.println("Molt malament, no pot ser un numero negatiu");
+                break;
+            }
         }while (numero != random);
-            System.out.println("Has guanyat el numero random era: " + random);
+            System.out.println("Has guanyat el numero random era: " + random + ". Felicitats!");
 
 
 
